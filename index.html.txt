@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TWININGS</title>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header id="header">
+      
+      <div class="logo">
+        <img id="header-img" src="https://cdn.freebiesupply.com/logos/large/2x/twinings-of-london-2-logo-black-and-white.png" alt="Twinings of London logo" loading="lazy">
+      </div>
+      
+      <nav id="nav-bar">
+        <ul>
+          <li><a class="nav-link" href="#overview">Overview</a></li>
+          <li><a  class="nav-link" href="#content">Content</a></li>
+          <li><a  class="nav-link" href="#details">Details</a></li>
+          <li><a  class="nav-link" href="#about">About</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero"> <!--section #1 -->
+        <h1>Twinings Collection </h1>
+        <span class="hero-title">Fruit Flavoured & Herbal Infusions</span>
+        <span class="hero-sub">40 Envelopes</span>
+      </section>
+
+      <section id="overview">
+        <h2>Overview</h2>
+        <div class="container">
+          <div class="img-and-price">
+            <div class="box-img">
+              <img src="https://twinings.co.uk/cdn/shop/products/1-Union-Jack-Fruit-Flavoured-Herbal-Infusions-Collection-Envelopes.jpg?v=1620381972&width=832"
+              alt="Container of Herbal Infusions" loading="lazy">
+            </div>
+            <div class="order-button">
+              <p>£10.00 <span class="price">£13.00</span> </p>
+              <form >
+                <label for="quantity" class="sr-only">Quantity</label>
+                <input type="number" id="quantity" value="1" min="1">
+                <button id="submit1">Order now</button>
+              </form>
+            </div>
+          </div>
+          <div class="box-content">
+            <p>
+              <i class="fas fa-mug-hot"></i></i>This fabulous selection box contains four favourite infusions. Perfect for a mid-afternoon treat.
+            </p>
+            <p>
+              <i class="fas fa-envelope"></i>40 Envelopes. Each string & tag teabag is wrapped in its own envelope for extra freshness.
+            </p>
+            <p>
+              <i class="fas fa-gift"></i>Our Union Jack selection boxes are hugely popular gifts.
+            </p>
+          </div>
+        </div>
+        
+      </section> 
+      <!--section #3 -->
+      <section id="content"> 
+        <h2>Content</h2>
+        <p>The Twinings Collection Fruit Flavoured & Herbal Infusions contains the following flavours:</p>
+        
+        <div class="tbag-container">
+          <div class="peppermint tbag-zoom">
+            <div>
+              <img src="https://horecaessentials.co.uk/cdn/shop/files/611fBD7YE9L_9f21e1d0-4ceb-4953-ba78-d641961df871.jpg?v=1740228327" alt="A peppermint envelope">
+            </div>
+
+            <div class="tbag-text">
+              <p>10 x <span class=" flavor text-green">Peppermint</span> -Our classic peppermint. A refreshing, cool minty infusion.</p>
+            </div>
+          </div>
+          <div class="ginger tbag-zoom">
+            <div>
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdh9k8GL3iS1YX1130HdA0lifSDJMFilaCr4TiNRiHxovcnMUljoklELMy&s=10">
+            </div>
+            <div class="tbag-text">
+              <p>10 x <span class="text-orange flavor">Lemon & Ginger</span> -Revive your senses with real pieces of warm, spicy ginger blended with the fresh, zesty taste of lemons.</p>
+            </div>
+          </div>
+          <div class="bluberry tbag-zoom">
+            <div>
+              <img src="https://m.media-amazon.com/images/I/51EH4tZ+L+L.jpg">
+            </div>
+            <div class="tbag-text">
+              <p>10x<span class="flavor text-purple">Blackcurrant & Blueberry</span> -The sweet tang of lusciously plump blackcurrants lifts the blueberry flavour to create a super fruity blend.</p>
+            </div>
+          </div>
+          <div class="camomile tbag-zoom">
+            <div>
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAaCCUx54OTyHk72dW_iMIAWUtDr1CHvs-mJffb4imppkUx2k6eLUDd041&s=10">
+            </div>
+            <div class="tbag-text">
+              <p>
+               10 x <span class="flavor text-blue">Camomile</span> -Our classic camomile. A delicate, sweet floral infusion.
+              </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="details"> <!--section #3 -->
+        <h2>Ingredients</h2>
+        <details>
+          <summary><b>Peppermint</b></summary>
+          <p><b>Ingredients:</b> Peppermint</p>
+        </details>
+        <details>
+          <summary><b>Lemon & Ginger</b></summary>
+          <p><b>Ingredients:</b> Ginger Root (37%), Natural Lemon Flavourings With Other Natural Flavourings (25%), Lemongrass, Blackberry Leaves, Lemon Peel, Sweet Fennel, Natural Ginger Flavouring With Other Natural Flavourings (3.5%).</p>
+        </details>
+        <details>
+          <summary><b>Blackcurrant & Blueberry</b></summary>
+          <p>A blackcurrant & blueberry flavour infusions.</p>
+          <p><b>Ingredients:</b> Hibiscus, Rosehips, Blackberry Leaves, Natural Blackcurrant And Blueberry Flavourings With Other Natural Flavourings (7%), Liquorice Root.</p>
+        </details>
+        <details>
+          <summary><b>Camomile</b></summary>
+          <p><b>Ingredients:</b> Camomile.</p>
+        </details>
+        <p>Blended and packed in the EU.</p>
+      </section>
+
+      <!-- section#4 -->
+      <section id="about">
+        <h2>Our History</h2>
+        <p>Over 300 years of blending expertise. Find out where it all started back in 1706 and how Twinings have been pioneers in tea ever since.</p>
+        <iframe id="video" src="https://youtube.com/embed/oYKJvdeE9aM?" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" >
+        </iframe>
+
+        <h3>Doing Good</h3>
+        <p>
+          With your support, Twinings helps provide access to clean water for   villages across Darjeeling, helps improve mother and baby health in tea growing regions of Yunnan and helps improve health and nutrition in tea communities in Assam.
+        </p>
+      </section>
+      <hr>
+      <footer>
+        <div class="addy"> <!-- add something here -->
+          <div>
+            <p>Call us on 01264 313444</p>
+            <p>Visit our website at twinings.co.uk.</p>
+            <p>
+              Or write to us at R. Twinings and Company Limited, South Way, 
+              Andover, Hampshire, SP10 5AQ.
+            </p>
+          </div>
+          <div class="footer-logo">
+            <img class="twinings-logo" src="https://twinings.co.uk/cdn/shop/files/image_-_2026-05-15T140604.206.jpg?v=1778850386&width=1200" alt="Twinings logo" >
+            <p>
+              By Appointment to His Majesty King Charles III<br>
+              Tea and Coffee Merchants.<br>
+              R. Twining and Company Limited<br>
+            </p>
+          </div>
+        </div>
+
+        <form id="form" action="https://www.freecodecamp.com/email-submit">
+          <h3>Sign Up for our Emails</h3>
+          <p>Sign up to receive our latest promotions, products, recipes and expert guides. Unsubscribe at any time. </p>
+          <input id="email" type="email" placeholder="Your email" name="email">
+          <input id="submit" type="submit" value="send">
+        </form>
+      </footer>
+    </main>
+  </body>
+</html>
+
