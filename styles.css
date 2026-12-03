@@ -17,6 +17,7 @@ img{
   width: 100%;
   object-fit: cover;
   
+  
 }
 h1, h2, h3, .hero-title, .hero-sub{
   font-family:  'Fraunces', 'Times New Roman', serif;
@@ -63,7 +64,7 @@ html{
 
 body{
   font-family: "DM sans", sans-serif;
-  margin-bottom: 2rem;
+  color: #333333;
 }
 
 #header{
@@ -74,11 +75,11 @@ body{
   top: 0;
   background-color: white;
   width: 100vw;
-  
+  border-bottom: 1px solid rgb(0, 0, 0, 0.1);
 }
 .logo{
-  width: 125px;
-  height: 5rem;
+  width: 100px;
+  height: 100%;
   background-color: white;
 }
 #header-img{
@@ -238,6 +239,7 @@ main > footer{
 .tbag-container img{
   width: 100px;
   border-radius: 30px 0;
+  margin: 0 0.5em;
 }
 .tbag-zoom{
   transition: transform 0.3s ease;
@@ -246,14 +248,14 @@ main > footer{
   transform: scale(1.2);
 }
 .peppermint{
-  box-shadow: 4px 4px 2px 2px green;
+  box-shadow: 4px 4px 20px green;
   background-color: rgba(0, 125, 0, 0.5);
 }
 .peppermint:hover{
   box-shadow: 0 0 20px 7px green;
 }
 .ginger{
-  box-shadow: 4px 4px 2px 2px orange;
+  box-shadow: 4px 4px 20px orange;
   background-color: rgba(225, 165, 0, 0.5);
 }
 .ginger:hover{
@@ -261,15 +263,15 @@ main > footer{
 }
 
 .bluberry{
-  box-shadow: 4px 4px 2px 2px purple;
+  box-shadow: 4px 4px 20px purple;
   background-color: rgba(128, 0, 128, 0.5);
 }
-.blueberry:hover{
+.bluberry:hover{
   box-shadow: 0 0 20px 7px purple;
 }
 
 .camomile{
-  box-shadow: 4px 4px 2px 2px blue;
+  box-shadow: 4px 4px 20px blue;
   background-color: rgba(0, 0, 255, 0.5);
 }
 .camomile:hover{
@@ -374,7 +376,7 @@ footer #form{
 }
 #submit{
   height: 40px;
-  background-color: rgb(32, 32, 32);
+  background-color: rgb(216, 147, 147);
   color: white;
   border: 0;
   border-radius: 5px;
@@ -393,10 +395,27 @@ footer #form{
   font-size: 0.6rem;
   
 }
-.twinings-logo{
-  width: 100px;
-  aspect-ratio: 4/3;
+.footer-logo img{
+  width: 100%;
+  
 }
+footer a{
+  color: #333333;
+  text-decoration: underline;
+}
+footer a:visited{
+  color: purple;
+}
+footer a:focus{
+  color: green;
+}
+footer a:hover{
+  text-decoration: none;
+}
+footer a:active{
+  color: orange;
+}
+
 .addy{
   display: flex;
   flex-direction: column;
@@ -412,7 +431,7 @@ footer #form{
 @media only screen and (min-width: 460px){
   #header{
     flex-direction: row;
-    align-items: center;
+    align-items: end;
     
   }
   #nav-bar ul{
